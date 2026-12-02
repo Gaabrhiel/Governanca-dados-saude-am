@@ -1,0 +1,33 @@
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+*~
+
+# Configurações locais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credenciais
+.env
+.env.*
+*.pem
+*.key
+
+# Python e análise de dados
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Artigos científicos armazenados localmente
+03_Base/Artigos/
+03_Base/Artigos_PDF/
+
+# Arquivos compactados
+*.zip
+*.rar
+*.7z
